@@ -1,0 +1,144 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* ### Primary */
+
+  --red: hsl(0, 78%, 62%);
+  --cyan: hsl(180, 62%, 55%);
+  --orange: hsl(34, 97%, 64%);
+  --blue: hsl(212, 86%, 64%);
+
+  /* ### Neutral */
+
+  --grey-500: hsl(234, 12%, 34%);
+  --grey-400: hsl(212, 6%, 44%);
+  --white: hsl(0, 0%, 100%);
+}
+
+/* ========== Mobile First ========== */
+
+body {
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  background-color: var(--white);
+
+  /* display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 16px; */
+}
+
+.container {
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 40px 16px;
+}
+
+.hero {
+  text-align: center;
+  max-width: 500px;
+  width: 100%;
+  margin: 0 auto 40px;
+}
+
+.hero-title {
+  font-weight: 200;
+  color: var(--grey-500);
+  font-size: 26px;
+  line-height: 1.4;
+  margin-bottom: 12px;
+}
+
+.hero-title span {
+  font-weight: 700;
+  display: block;
+}
+
+.hero-text {
+  color: var(--grey-400);
+  line-height: 1.6;
+}
+
+.features {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+}
+
+.middle {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  background-color: var(--white);
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 14px 20px rgba(0, 0, 0, 0.2);
+
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  width: 100%;
+  max-width: 350px;
+  margin-inline: auto;
+}
+
+/* line color */
+.card.cyan {
+  border-top: 4px solid var(--cyan);
+}
+.card.red {
+  border-top: 4px solid var(--red);
+}
+.card.yellow {
+  border-top: 4px solid var(--orange);
+}
+.card.blue {
+  border-top: 4px solid var(--blue);
+}
+
+.card h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--grey-500);
+}
+
+.card p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--grey-400);
+}
+
+.card img {
+  width: 48px;
+  height: 48px;
+  align-self: flex-end;
+  margin-top: 12px;
+}
+
+@media (min-width: 700px) {
+  .hero-title {
+    font-size: 32px;
+  }
+
+  .features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* display: flex;
+    flex-direction: row; */
+    gap: 24px;
+    align-items: center;
+  }
+}
